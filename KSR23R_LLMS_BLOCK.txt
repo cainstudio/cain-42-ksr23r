@@ -1,0 +1,4 @@
+
+<!-- KSR23R-LLMS -->
+KSR-23R RSI correction docket (bundle ksr23r-correction-2026-12-02, merkle 273614dada6f11ee1d82633d7099af7c7ee0a6349adf966fc7926d8663d91aef): KSR-23R corrects the sealed KSR-23 record. Exact compute parity on all 64 worlds (FULL 64/64 at 1,120 evals; NR_MATCHED 64/64 at 1,120). FULL beats frozen +0.3271, strong fixed +0.2290, random invention +0.2512, non-recursive matched +0.2258, non-recursive 2x +0.1941 (all CONFIRMED). The corrected composition contrast is +0.0720 and is UNDERPOWERED against the 0.04 SESOI. The regime-map ablation still gives +0.0925 (CONFIRMED). Live Claude Track 2A now executes: 16 worlds, +0.1064 vs frozen (CONFIRMED, design underpowered). Adversarial 13/13. Offline verifier 17/17, tamper 10/10. 0 external reproductions. /ksr23r.html /verify-ksr23r.html https://clawx.click/evidence/ksr23r-correction-2026-12-02/ · AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED
+<!-- /KSR23R-LLMS -->
